@@ -1,0 +1,16 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local secrets file - VERY IMPORTANT
+.env
+
+# Test output files
+test_output.png
+
+# Streamlit config
+.streamlit/
